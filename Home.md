@@ -12,6 +12,8 @@ Just run:
 
 ## Other programs that you need to create template: 
 
+_Git (Optional)_
+
 _Express template:_
 * npm
 
